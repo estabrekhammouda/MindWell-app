@@ -1,0 +1,236 @@
+/* RecommendationSystem.css */
+:root {
+  --primary-light: #E8F3D6;
+  --primary-medium: #C8E6C9;
+  --primary-dark: #A8D8B9;
+  --text-dark: #2a2a2a;
+  --text-muted: #5a5a5a;
+  --card-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+}
+
+.recommendation-container {
+  font-family: 'Poppins', sans-serif;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+  
+}
+
+/* Card Styling */
+.custom-card {
+  background: white;
+  border-radius: 18px;
+  border: none;
+  box-shadow: var(--card-shadow);
+  overflow: hidden;
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1) !important;
+}
+
+.custom-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.1);
+  
+}
+
+.card-body {
+  padding: 2.5rem;
+  
+}
+
+.card-title {
+  color: var(--text-dark);
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  position: relative;
+  display: inline-block;
+}
+
+.card-title::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  width: 50px;
+  height: 4px;
+  background: var(--primary-dark);
+  border-radius: 2px;
+}
+
+/* Search Section */
+.search-container {
+  display: flex;
+  gap: 12px;
+  margin-top: 2.5rem;
+}
+
+.search-input {
+  border-radius: 12px;
+  border: 2px solid var(--primary-medium);
+  padding: 14px 20px;
+  flex-grow: 1;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  background-color: rgba(255, 255, 255, 0.9);
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: var(--primary-dark);
+  box-shadow: 0 0 0 3px rgba(168, 216, 185, 0.3);
+  background-color: white;
+}
+
+.search-input::placeholder {
+  color: var(--text-muted);
+  opacity: 0.6;
+}
+
+.submit-btn {
+  background-color: var(--primary-dark);
+  border: none;
+  border-radius: 12px;
+  padding: 0 28px;
+  color: white;
+  font-weight: 600;
+  font-size: 1rem;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+}
+
+.submit-btn:hover {
+  background-color: #C8E6C9;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(168, 216, 185, 0.3);
+}
+
+.submit-btn:active {
+  transform: translateY(0);
+}
+
+.submit-btn:disabled {
+  background-color: #cccccc;
+  transform: none;
+  box-shadow: none;
+}
+
+/* Results Sections */
+.recommendation-section {
+  margin: 2.5rem 0;
+  padding: 1.8rem;
+  background: rgba(232, 243, 214, 0.3);
+  border-radius: 14px;
+  border-left: 5px solid var(--primary-dark);
+  transition: all 0.3s ease;
+}
+
+.recommendation-section:hover {
+  background: #E8F3D6 !important;
+}
+
+.section-title {
+  color: var(--text-dark);
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 1.2rem;
+  display: flex;
+  align-items: center;
+}
+
+.section-title i {
+  margin-right: 12px;
+  font-size: 1.3rem;
+  color: var(--primary-dark);
+}
+
+.recommendation-list {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.recommendation-list li {
+  padding: 14px 16px;
+  margin: 8px 0;
+  border-radius: 8px;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+  transition: all 0.3s ease;
+}
+
+.recommendation-list li:hover {
+  transform: translateX(5px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.recommendation-list a {
+  color: var(--text-dark);
+  text-decoration: none;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+}
+
+.recommendation-list a::before {
+  content: '→';
+  margin-right: 12px;
+  color: var(--primary-dark);
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.recommendation-list a:hover::before {
+  margin-right: 16px;
+}
+
+/* Empty State */
+.text-muted {
+  color: var(--text-muted);
+  font-style: italic;
+  padding: 1rem 0;
+  opacity: 0.8;
+}
+
+/* Error State */
+.alert {
+  border-radius: 12px;
+  margin-top: 1.5rem;
+  background: #fff0f0;
+  border-left: 5px solid #ff6b6b;
+  padding: 1.2rem;
+}
+
+/* Loading State */
+.spinner-border {
+  width: 1.2rem;
+  height: 1.2rem;
+  border-color: currentColor transparent currentColor transparent;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .recommendation-container {
+    padding: 1.5rem;
+  }
+  
+  .card-body {
+    padding: 1.8rem;
+  }
+  
+  .search-container {
+    flex-direction: column;
+  }
+  
+  .submit-btn {
+    width: 100%;
+    padding: 14px;
+  }
+  
+  .recommendation-section {
+    padding: 1.4rem;
+  }
+}

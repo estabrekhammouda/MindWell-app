@@ -1,0 +1,125 @@
+/* Journal Page Custom Styles */
+
+/* Base Card Styles */
+.journal-card {
+  transition: all 0.3s ease;
+  border-radius: 12px;
+  border: 1px solid #C8E6C9;
+  overflow: hidden;
+  background-color: var(--card-bg, #ffffff);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  color: var(--text-color, #333333);
+  transform: translateY(0);
+}
+
+/* Hover Effects */
+.journal-card:not(.expanded):hover {
+  transform: translateY(-10px) !important;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Expanded Card Styles */
+.journal-card.expanded {
+  position: fixed !important;
+  top: 50% !important;
+  left: 50% !important;
+  transform: translate(-50%, -50%) !important;
+  width: 80vw !important;
+  max-width: 800px !important;
+  height: 80vh !important;
+  max-height: 600px !important;
+  z-index: 1000 !important;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.3) !important;
+  overflow-y: auto !important;
+  background-color: var(--card-bg) !important;
+  color: var(--text-color) !important;
+}
+
+/* Card Content Styles */
+.journal-card .card-body {
+  padding: 1rem;
+  background-color: inherit;
+}
+
+.journal-card .card-title,
+.journal-card .card-text,
+.journal-card .text-muted {
+  color: inherit !important;
+}
+
+/* Icons */
+.journal-card .bi-pencil-square,
+.journal-card .bi-trash {
+  font-size: 1.2rem;
+  color: #6B7280 !important;
+  transition: color 0.3s ease;
+}
+
+.journal-card .bi-pencil-square:hover,
+.journal-card .bi-trash:hover {
+  color: #138a62 !important;
+}
+
+/* Overlay */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 999;
+  display: none;
+}
+
+.overlay.active {
+  display: block;
+}
+
+/* Prompt Card Styles */
+.prompt-card {
+  transition: all 0.3s ease;
+  border-radius: 8px;
+  background-color: #ffffff;
+  border: 1px solid #C8E6C9;
+  cursor: pointer;
+}
+
+.prompt-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  background-color: #f8f9fa;
+}
+
+/* Color Options */
+.color-option {
+  transition: all 0.2s ease;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 1px solid #ddd;
+}
+
+.color-option:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+}
+
+.color-option.selected {
+  border: 2px solid #333;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .journal-card {
+    width: 100%;
+    margin-bottom: 1rem;
+  }
+  
+  .journal-card.expanded {
+    width: 95vw !important;
+    height: 90vh !important;
+  }
+}

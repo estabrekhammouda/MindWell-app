@@ -1,0 +1,228 @@
+/* Professional.css - Modern and Responsive */
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #f5f0eb;
+  }
+  
+  .professional-container {
+    min-height: 100vh;
+    width: 100%;
+    margin: 0; /* Remove margin-bottom */
+    padding: 0; /* Ensure no extra padding */
+    box-sizing: border-box;
+  }
+  .btn {
+    display: flex;
+    height: 52px;
+    padding: 15px 32px 15px 36.844px;
+    justify-content: center; /* Changed from flex-end */
+    align-items: center; /* Changed from flex-start */
+    gap: 7.75px;
+    border-radius: 8px;
+    border: 0px solid #E5E7EB;
+    background: #C8E6C9;
+    color: white;
+  }
+  .btn:hover {
+    background: #A8D8B9;
+
+  }
+  /* Progress Steps */
+  .Professional-progress-steps {
+    max-width: 1000px;
+    margin: 1rem auto;
+    padding: 0 15px;
+    max-width: 1000px;
+    margin: 0 auto; /* Center align */
+    padding: 0 15px;
+    
+  }
+  
+  .step-circle {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #eaeaea;
+    color: #333333;
+    font-size: 16px;
+    font-weight: 500;
+  }
+  
+  .step-circle.completed {
+    background-color: #c8e6c9;
+    color: #ffffff;
+  }
+  
+  .step-circle.active {
+    background-color: #eaeaea;
+    border: 2px solid #c8e6c9;
+  }
+  
+  .step-label {
+    font-size: 16px;
+    color: #333333;
+  }
+  
+  
+  .connector-line {
+    flex-grow: 1;
+    height: 4px;
+    background-color: #fafafa;
+    margin: 0 20px;
+    position: relative;
+    display: block;
+    max-width: 100%;
+  }
+.fill{
+  border-radius: 10px;
+  background-color: #c8e6c9;
+  height: 100%;
+  width: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+
+  /* Main Card */
+  .content-wrapper {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 15px;
+  }
+  
+  .main-card {
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0px 20px 25px rgba(0, 0, 0, 0.1), 0px 8px 10px rgba(0, 0, 0, 0.1);
+  margin-bottom: 3rem;
+}
+  
+  /* Sidebar */
+  
+  
+  /* Form Styles */
+  .form-title {
+    color: #333333;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+  }
+  
+  .form-label {
+    color: #333333;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+  }
+  
+  .custom-input,
+  .custom-select,
+  .custom-file-input {
+    background-color: #eaeaea;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    padding: 12px 16px;
+    height: auto;
+    font-size: 16px;
+    box-shadow: 2px 4px 8px rgba(168, 216, 185, 0.25);
+    transition: all 0.3s ease;
+  }
+  
+  .custom-input:focus,
+  .custom-select:focus,
+  .custom-file-input:focus {
+    border-color: #a8d8b9;
+    box-shadow: 2px 4px 12px rgba(168, 216, 185, 0.4);
+    outline: none;
+  }
+  
+  .custom-button {
+    background-color: #c8e6c9;
+    color: #333333;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 24px;
+    font-size: 18px;
+    font-weight: 500;
+    min-width: 135px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .custom-button:hover {
+    background-color: #a8d8b9;
+    color: #333333;
+  }
+  .side {
+    background-color: #a8d8b9;
+    height: 100vh;
+    width: 250px;
+    display: flex; /* Use flexbox for layout control */
+    align-items: center; /* Center vertically */
+    justify-content: center;
+    
+  }
+  .sidebar-image {
+    max-width: 200px; /* Set a maximum width for the image */
+    max-height: 200px; /* Set a maximum height for the image */
+    width: auto; /* Maintain aspect ratio */
+    height: auto;}
+    .text {
+      color: white;
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+    .Documents-btn:hover .filePage {
+      transform: translateY(-5px);
+    }
+    .Documents-btn:hover {
+      background-color: rgb(58, 58, 94);
+    }
+    .Documents-btn:active {
+      transform: scale(0.95) ;
+    }
+    .Documents-btn:hover .fileFront {
+      transform: rotateX(30deg);
+    }
+    
+  
+  /* Responsive adjustments */
+  @media (max-width: 767.98px) {
+    .form-title {
+      font-size: 20px;
+      text-align: center;
+    }
+  
+    .card-body {
+      padding: 1.5rem;
+    }
+    
+    .step-label {
+      font-size: 14px;
+    }
+    
+    .btn {
+      width: 100%;
+    margin-top: 1rem;
+    margin-left: 0; 
+    }
+  }
+  
+  @media (max-width: 575.98px) {
+    .progress-steps {
+      padding: 0 10px;
+    }
+    
+    .connector-line {
+      width: 40px;
+      margin: 0 10px;
+    }
+    
+    .card-body {
+      padding: 1rem;
+    }
+  }

@@ -1,0 +1,265 @@
+
+.mindwell-app {
+    background: #F5F0EB;
+    min-height: 100vh;
+  }
+  .Daily{
+    background: #ffffff;
+    height: 50px;
+    text-align: center;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+   
+  }
+  .Daily button{
+    background: transparent !important;
+    color: #333;
+    border: none;
+    font-family: 'Poppins', sans-serif;
+    font-weight: bold;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .Daily button:hover{
+   transform: scale(1.05);
+    transition: transform 0.2s;
+  }
+  /* Header adjustments */
+  .app-header {
+    box-shadow: 0px 1px 2px 0px rgba(0, 0, 0, 0.05);
+  
+  }
+  
+  .main-nav h1 {
+    color: #333;
+    font-family: Poppins;
+    font-size: 24px;
+    font-weight: 600;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    
+    
+  
+  }
+  
+  .main-nav a {
+    color: #333;
+    font-family: Poppins;
+  }
+  .search-input:focus {
+    outline: none;
+    border-color: #333; 
+  }
+  
+  .search-container {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-right: 10px;
+  }
+  
+  .search-label {
+    display: flex;
+    align-items: center;
+    color: #333;
+    margin-left: 10px; 
+  }
+  
+  .search-input {
+    width: 256px;
+    height: 40px;
+    padding: 0 16px;
+    align-items: center;
+    border-radius: 9999px;
+    border: none;
+    background: #EAEAEA;
+    font-family: Poppins;
+    font-size: 14px;
+  }
+  
+  .search-input:focus {
+    outline: none;
+    box-shadow: 0 0 0 1px #333;
+  }
+  
+  @media (max-width: 768px) {
+    .search-container {
+      width: 100%;
+      margin-top: 10px;
+      order: 3; 
+    }
+    
+    
+    .search-input {
+      width: 100%;
+    }
+  }
+  
+  /* Create Post Section */
+  .create-post {
+    border-radius: 12px;
+    background: #fff;
+    
+  }
+  
+  .post-input textarea {
+    resize: none;
+    background: transparent;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    color: #333;
+  }
+  
+  
+  
+  .post-button {
+    background-color: #C8E6C9 !important;
+    color: #333;
+    border: none;
+    padding: 10px !important;
+    border-radius: 20px;
+    white-space: nowrap;
+    margin-left: 2px; 
+    
+  }
+  
+  .post-button:hover {
+    background-color: #A8D8B9 !important;
+  }
+  
+  /* Posts */
+  .post {
+    border-radius: 8px;
+  }
+  
+  .post-time {
+    color: #666;
+    font-size: 0.9rem;
+  }
+  
+  .post-actions button {
+    color: #333 !important;
+  }
+  .btn{
+    background-color: transparent !important;
+    border: none !important;
+  }
+  .btn:hover{
+    border: none !important;
+    transform: scale(1.05);
+    transition: transform 0.2s;
+  }
+  /* Comments */
+  .comment-time {
+    color: #666;
+    font-size: 0.8rem;
+  }
+  
+  .load-more {
+    background: #C8E6C9 !important;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+  }
+  .load-more:hover{
+    background: #A8D8B9 !important;
+  }
+  .Cbtn{
+    background: #C8E6C9;
+    color: #333;
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+    white-space: nowrap;
+  }
+  .Cbtn:hover{
+    background-color: #A8D8B9;
+  }
+  
+  /* Avatar image */
+  .avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+  
+  /* Responsive adjustments */
+  @media (max-width: 768px) {
+    .main-nav {
+      gap: 1rem;
+    }
+    
+    .post-input {
+      flex-wrap: wrap;
+    }
+    
+    .post-input textarea {
+      order: 1;
+      width: 100%;
+      margin-top: 10px;
+    }
+  }
+  /* Single line textarea styles */
+  .single-line-textarea {
+    white-space: nowrap; /* Prevent wrapping */
+    overflow-x: auto; /* Horizontal scrolling */
+    overflow-y: hidden; /* Hide vertical scroll */
+    resize: none; /* Disable manual resizing */
+    height: 40px; /* Fixed height */
+    line-height: 20px; /* Center text vertically */
+    padding-right: 100px; /* Space for button */
+  }
+  .create-post .form-control:focus {
+    border-color: #C8E6C9 !important; /* Matches your button color */
+    box-shadow: 0 0 0 2px rgba(200, 230, 201, 0.5) !important;
+    outline: none;
+  }
+  
+  /* Responsive adjustments */
+  @media (max-width: 768px) {
+    .create-post .card-body {
+      flex-wrap: nowrap; /* Prevent wrapping on small screens */
+      overflow-x: auto; /* Allow horizontal scrolling if needed */
+    }
+    
+    .single-line-textarea {
+      min-width: 150px; /* Minimum width before scrolling */
+    }
+  }
+  
+  
+  /* Dropdown styles */
+  .post-menu {
+    position: relative;
+    z-index: 1;
+    background-color: transparent !important;
+  }
+  
+  .dropdown-menu {
+    min-width: 120px;
+    border: 1px solid #eee;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    background: white !important;
+    margin-bottom: -100px;
+  }
+  
+  .dropdown-item {
+    padding: 8px 12px;
+    font-size: 14px;
+    color: #333;
+    text-decoration: none;
+    display: block;
+    background: none;
+    border: none;
+    width: 100%;
+    text-align: left;
+  }
+  
+  .dropdown-item:hover {
+    background-color: #f8f9fa !important;
+  }

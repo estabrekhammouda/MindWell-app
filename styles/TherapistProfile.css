@@ -1,0 +1,117 @@
+/* Add this to your global CSS file or inside a <style> tag */
+.custom-card {
+  /* Smooth transition */
+  background-color: #ffffff; /* Default card background */
+}
+
+/* Remove hover effects */
+.custom-card:hover {
+    background-color: #ffffff !important; /* Keep the same background color */
+    box-shadow: none !important; /* Remove any shadow changes */
+  }
+
+/* Ensure no unwanted transitions on other elements */
+* {
+  transition: none !important;
+  transform: none !important;
+}
+
+/* Optional: Style active menu items */
+.list-group-item.active {
+  background-color: #C8E6C9; /* Match your accent color */
+  border-color: #C8E6C9;
+}
+
+@media (max-width: 768px) {
+    .card {
+      margin-bottom: 20px !important;
+    }
+  }
+  body {
+    font-family: 'Poppins', sans-serif !important;
+  }
+  
+  .card {
+    border-radius: 12px !important;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+  }
+/* Navbar adjustments */
+/* App Header */
+.app-header {
+  box-shadow: 0px 1px 2px 0px rgba(0, 0, 0, 0.05); /* Subtle shadow */
+}
+
+/* Navbar Links */
+.navbar-nav .nav-link {
+  color: #333 !important; /* Ensure text color matches design */
+  font-family: 'Poppins', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  transition: color 0.3s ease; /* Smooth hover effect */
+}
+
+.navbar-nav .nav-link:hover {
+  color: #C8E6C9 !important; /* Accent color on hover */
+}
+
+/* Notification Icon */
+.bi-bell-fill {
+  font-size: 20px;
+  color: #333333;
+  cursor: pointer;
+}
+
+.bi-bell-fill:hover {
+  color: #C8E6C9; /* Accent color on hover */
+}
+
+
+/* the edit page*/
+  /* Form labels */
+.form-label {
+    color: #6B7280;
+    font-weight: normal;
+  }
+  
+  /* Form inputs */
+  .form-control {
+    background-color: #F5F0EB; /* Light background for inputs */
+    border: 1px solid #C8E6C9; /* Match accent color */
+    border-radius: 8px; /* Rounded corners */
+  }
+  
+  /* Submit button */
+  .btn-success {
+    background-color: #C8E6C9 !important;
+    border-color: #C8E6C9 !important;
+    color: #333333 !important;
+    border-radius: 8px; /* Rounded corners */
+  }
+/* Modal Customizations */
+.modal-content {
+  border-radius: 12px;
+}
+
+.modal-header {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.modal-footer {
+  border-top: none;
+  padding-top: 0;
+}
+
+/* Profile Card Customizations */
+.custom-card {
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.custom-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1) !important;
+}
+
+  

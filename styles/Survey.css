@@ -1,0 +1,123 @@
+/* Survey.css */
+body {
+  background-color: #F5F0EB; /* Light green background */
+  font-family: "Poppins", sans-serif;
+  
+}
+
+.option:hover {
+  transform: scale(1.05);
+  transition: transform 0.3s ease-in-out;
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
+.option-container{
+  
+  border: 2px solid #c8e6c9;
+  border-radius: 8px; /* Rounded corners */
+  padding: 16px; /* Consistent padding */
+  cursor: pointer;
+  transition: all 0.3s ease-in-out; /* Smooth transitions */
+}
+
+/* Hover Effect */
+.card:hover {
+  background-color: #f0fff4; /* Light green hover effect */
+  border-color: #c8e6c9; /* Tea green border on hover */
+  transform: scale(1.05); /* Slightly enlarge on hover */
+  transition: all 0.3s ease-in-out; /* Smooth transitions */
+}
+
+/* Selected Card Style */
+.option.selected .card {
+  background-color: #a8d8b9 !important; /* Force tea green background for selected card */
+  border-color: #8bc34a !important; /* Highlight the border with a darker green */
+  transform: scale(1.05); /* Slightly enlarge when selected */
+}
+
+/* Image Scaling */
+.img-fluid {
+  max-width: 100%; /* Ensure the image scales within the container */
+  height: auto;
+}
+
+/* Label Font Size */
+.text-center {
+  font-size: 13px; /* Slightly smaller font size for labels */
+  color: #333;
+}
+h1, h2, h3 {
+  font-weight: 700; /* Bold headings */
+  font-size: large;
+}
+
+p, span, label {
+  font-weight: 350; /* Regular text */
+}
+
+button {
+  font-weight: 400; /* Medium-weight buttons */
+}
+/* Progress Bar */
+.progress-bar-container {
+  position: relative;
+  height: 8px; /* Height of the progress bar */
+  background-color: #EAEAEA; /* Light gray background for the empty portion */
+  border-radius: 4px; /* Rounded corners */
+  overflow: hidden; /* Hide any overflow */
+  margin-bottom: 24px; /* Spacing below the progress bar */
+}
+
+.progress-bar {
+  height: 100%; /* Full height of the container */
+  background-color: #a8d8b9; /* Celadon color for the filled portion */
+  transition: width 0.3s ease-in-out; /* Smooth animation for progress */
+}
+
+/* Navigation Buttons */
+.btn {
+  font-family: "Poppins", sans-serif; /* Ensure consistent font */
+  font-size: 14px; /* Adjust font size */
+  padding: 10px 20px; /* Add padding for better button sizing */
+  border-radius:  9999px;; /* Rounded corners */
+  transition: background-color 0.3s ease-in-out, color 0.3s ease-in-out; /* Smooth hover effect */
+}
+
+/* Previous Button */
+.btn-outline-secondary {
+  background-color: #ffffff; /* White background */
+  color: #333333; /* Text color */
+  border: 2px solid #c8e6c9; /* Border color */
+}
+
+.btn-outline-secondary:hover {
+  background-color: #c8e6c9; /* Background color on hover */
+  color: #333333; /* Text color remains the same */
+  border-color: #a8d8b9; /* Slightly darker border on hover */
+}
+
+/* Next/Submit Button */
+.btn-primary {
+  background-color: #c8e6c9; /* Tea green background */
+  color: #333333; /* Text color */
+  border: none; /* Remove default border */
+}
+
+.btn-primary:hover {
+  background-color: #a8d8b9; /* Slightly darker background on hover */
+  color: #333333; /* Text color remains the same */
+}
+
+
+/* Sub-Container Styling */
+.bg-white.rounded-3.shadow-sm.p-4 {
+  border-radius: 16px !important; /* Rounded corners */
+  background: #fff; /* White background */
+  box-shadow: 
+  4px 8px 12px rgba(200, 230, 201, 0.3), /* Soft tea green shadow */
+  0px 10px 20px rgba(0, 0, 0, 0.1) !important; /* Slight dark shadow for depth */
+  padding: 24px; /* Adjust padding for spacing */
+}

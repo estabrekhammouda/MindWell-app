@@ -1,0 +1,232 @@
+/* Signup.css */
+* {
+    box-sizing: border-box;
+  }
+  
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%; /* Ensure full height */
+  }
+  
+  .signup-container {
+    background-color: #f5f0eb;
+    display: flex;
+    height: 100%;
+    width: 100%;
+  }
+  
+  .left-section {
+    padding: 2rem 1rem;
+    width: 100%;
+    max-width: 600px;
+    margin-top: 5px;
+    margin-bottom: 350px;
+    
+  }
+  
+  /* Responsive header */
+  .header {
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+  
+  .title {
+    color: #333;
+    font-family: Poppins, sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.2;
+    
+    margin-bottom: 1rem;
+    width: auto; /* Remove fixed width */
+    height: auto; /* Remove fixed height */
+  }
+  
+  .subtitle {
+    color: #4B5563;
+    font-family: Poppins, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.3;
+    width: auto; /* Remove fixed width */
+    height: auto; /* Remove fixed height */
+    padding: 0 0.5rem;
+  }
+  
+  .signup-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .form-group {
+    position: relative;
+    margin-bottom: 1.5rem;
+  }
+  
+  .form-group label {
+    color: #333333;
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    display: block;
+    margin-bottom: 0.5rem;
+  }
+  
+  .form-group input {
+    background-color: #ffffff;
+    border: 1px solid #eaeaea;
+    border-radius: 8px;
+    color: #333;
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    padding: 12px 16px;
+    width: 100%;
+    box-shadow: 2px 4px 8px rgba(168, 216, 185, 0.5);
+  }
+  
+  .form-group input:focus {
+    outline: none;
+    border-color: #74b9ff;
+  }
+  
+  .signup-button {
+    background-color: #c8e6c9;
+    color: #333333;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 24px;
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.3s;
+  }
+  
+  .signup-button:hover {
+    background-color: #a8d8b9;
+  }
+  
+  .disclaimer {
+    color: #4b5563;
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    text-align: center;
+    margin-top: 1rem;
+    width: auto; /* Remove fixed width */
+    height: auto; /* Remove fixed height */
+  }
+  
+  .login-link-container {
+    width: 100%;
+    margin-top: 1.5rem;
+  }
+  
+  .login-link {
+    color: #A8D8B9;
+    text-align: center;
+    font-family: Poppins, sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+  }
+  .login-link:visited{
+    color: #A8D8B9;
+  }
+  
+  .login-link a {
+    color: #A8D8B9;
+    font-family: "Poppins", sans-serif;
+    text-decoration: none;
+    font-weight: 700;
+  }
+  
+  .right-section {
+    position: relative;
+    height: 100%;
+    overflow: hidden;
+  }
+  
+  .illustration-content {
+    position: absolute;
+    bottom: 50%;
+    left: 0;
+    right: 0;
+    text-align: center;
+    padding: 0 1rem;
+    z-index: 2;
+  }
+  
+  .main-illustration {
+    position: relative;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    z-index: 1;
+  }
+  
+  .illustration-title {
+    color: #333;
+    text-align: center;
+    font-family: Quicksand, sans-serif;
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1.3;
+    margin-bottom: 0.5rem;
+  }
+  
+  .illustration-text {
+    color: #000;
+    text-align: center;
+    font-family: Quicksand, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.4;
+  }
+  .signup-button a:visited , .signup-button a:link{
+    text-decoration: none;
+    color: #333333;
+  } 
+  
+  /* Mobile responsive adjustments */
+  @media (max-width: 767.98px) {
+    .title {
+      font-size: 22px;
+    }
+    
+    .subtitle {
+      font-size: 14px;
+    }
+    
+    .left-section {
+      padding: 1.5rem 1rem;
+    }
+    
+    .form-group {
+      margin-bottom: 1rem;
+    }
+    
+    .form-group input {
+      padding: 10px 14px;
+      font-size: 14px;
+    }
+    
+    .disclaimer {
+      font-size: 12px;
+    }
+  }
+  
+  /* Small mobile adjustments */
+  @media (max-width: 575.98px) {
+    .title {
+      font-size: 20px;
+    }
+    
+    .left-section {
+      padding: 1rem;
+    }
+    
+    .signup-button {
+      padding: 10px 20px;
+      font-size: 14px;
+    }
+  }
